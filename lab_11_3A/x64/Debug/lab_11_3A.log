@@ -1,0 +1,6 @@
+﻿  lab_11_3A.cpp
+C:\Users\hihry\OneDrive\Desktop\фізмат\АП\Student\PR11\lab_11_3A\lab_11_3A\lab_11_3A.cpp(139,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\hihry\OneDrive\Desktop\фізмат\АП\Student\PR11\lab_11_3A\lab_11_3A\lab_11_3A.cpp(160,8): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\hihry\OneDrive\Desktop\фізмат\АП\Student\PR11\lab_11_3A\lab_11_3A\lab_11_3A.cpp(201,8): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\hihry\OneDrive\Desktop\фізмат\АП\Student\PR11\lab_11_3A\lab_11_3A\lab_11_3A.cpp(237,8): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  lab_11_3A.vcxproj -> C:\Users\hihry\OneDrive\Desktop\фізмат\АП\Student\PR11\lab_11_3A\x64\Debug\lab_11_3A.exe
